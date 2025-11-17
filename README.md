@@ -4,8 +4,8 @@
 - 🔭 I’m currently working on [Carcomps](https://github.com/MRoland712/Vizsgaremek-projekt-1..git)
      As well as [My website](https://github.com/Dorxy56/www.drxy.hu)
 
-- 🌱 I’m currently studying **Java, JS, HTML, PHP.**
-     but i also know basic / semi-intermidiate **C# (.net), batch (.bat), SQL, Python.**
+- 🌱 I’m currently studying **Java**
+     but i also know basic / semi-intermidiate **C# (.net), batch (.bat), SQL, Python, JS, HTML, PHP.**
 
 - 👨‍💻 Most of my projects will be available at [www.drxy.hu](www.drxy.hu)
 
