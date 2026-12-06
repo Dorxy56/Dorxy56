@@ -1,8 +1,7 @@
 <h1 align="center">Hi 👋, I'm Drxy</h1>
 <h3 align="center">A developer from Hungary currently working/studying as a software developer / tester</h3>
 
-- 🔭 I’m currently working on [Carcomps](https://github.com/MRoland712/Vizsgaremek-projekt-1..git)
-     As well as [My website](https://github.com/Dorxy56/www.drxy.hu)
+- 🔭 I’m currently working on [AquaRobotX'S competition]([https://github.com/MRoland712/Vizsgaremek-projekt-1..git](https://github.com/MRoland712/CSO-Robotika))
 
 - 🌱 I’m currently studying **C**
      but i also know basic / semi-intermidiate **Java, C# (.net), batch (.bat), SQL, Python, JS, HTML, PHP.**
